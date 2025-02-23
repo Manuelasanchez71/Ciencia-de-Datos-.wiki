@@ -31,6 +31,8 @@
 
 ## 🚀 ¡Empieza ahora!  
 📖 [Leer Introducción](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Introducci%C3%B3n)
+🎯 [Objetivos del Proyecto](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Objetivos)
+
  
 
 ---
