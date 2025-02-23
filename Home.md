@@ -5,14 +5,35 @@
 ---
 
 ## 📊 ¿Qué puedes encontrar aquí?
-- 🔍 **Análisis detallado** de bienestar en diferentes áreas de la vida.  
-- 📈 **Visualizaciones interactivas** para entender mejor los datos.  
-- 📌 **Comparaciones** para tomar mejores decisiones personales.  
-
-## 🚀 Comienza ahora
-🔗 [Explorar Dashboard](#)  
-🔗 [Guía de Uso](#)  
+✔️ **Evaluación personalizada** sobre tu bienestar.  
+✔️ **Gráficos dinámicos** con datos en tiempo real.  
+✔️ **Comparaciones y recomendaciones** basadas en tus respuestas.  
+✔️ **Áreas de enfoque** como salud, relaciones, finanzas y crecimiento personal.  
 
 ---
 
-📌 *Proyecto basado en datos reales para ayudarte a visualizar tu bienestar de manera integral.*
+## 🧩 Áreas de la Vida que Analizamos  
+🌱 **Bienestar Físico** → Salud, alimentación y ejercicio.  
+💰 **Estabilidad Financiera** → Ahorros, ingresos y hábitos de gasto.  
+💖 **Relaciones Personales** → Familia, amigos y vida social.  
+📚 **Crecimiento Personal** → Educación, metas y propósito de vida.  
+🎭 **Entretenimiento y Ocio** → Tiempo libre, hobbies y descanso.  
+
+---
+
+## 📈 ¿Cómo funciona?  
+1️⃣ **Responde preguntas sobre tu vida actual** en cada área.  
+2️⃣ **Analizamos tus respuestas** con datos y estudios reales.  
+3️⃣ **Te mostramos gráficos personalizados** para visualizar tu bienestar.  
+ 
+
+---
+
+## 🚀 ¡Empieza ahora!  
+🔗 [📊 Explorar Dashboard](#)  
+🔗 [📖 Guía de Uso](#)  
+🔗 [📝 Realizar Test](#)  
+
+---
+
+📌 *Basado en estudios científicos y datos reales para ayudarte a visualizar tu bienestar de manera integral.*  
