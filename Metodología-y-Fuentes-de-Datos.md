@@ -1,23 +1,18 @@
-# 📚 Metodología y Fuentes de Datos  
+## 📊 Metodología y Fuentes de Datos  
 
-## 📥 Origen de los Datos  
-Los datos utilizados en este análisis provienen de **encuestas realizadas a distintos participantes**.  
-Estas encuestas han permitido recopilar información clave sobre diversas categorías evaluadas.  
+### 🔹 Origen de los Datos  
+Los datos provienen de encuestas realizadas a distintos participantes, recopilando información sobre su edad, género, estado civil y calificaciones en diversas categorías.  
+
+### 🔹 Transformación y Procesamiento de Datos  
+Los datos han sido procesados utilizando **Python y bibliotecas especializadas** para su limpieza, organización y análisis. Se han aplicado diversas técnicas como:  
+- **Pandas**: Para manipulación y limpieza de datos.  
+- **NumPy**: Para cálculos y transformación de matrices de datos.  
+- **Matplotlib / Seaborn**: Para visualización de datos en gráficos interactivos.  
+
+### 🔹 Medidas y Cálculos Utilizados  
+Para el análisis y visualización de la información, se han aplicado:  
+- **Cálculo del promedio de calificación** en cada categoría.  
+- **Conteo de registros por categoría** para determinar la distribución de respuestas.  
+- **Segmentación de datos** por variables como sexo, edad y estado civil para encontrar tendencias.  
 
 ---
-
-## 🔄 Transformación en Power BI  
-Para optimizar el análisis, se han aplicado distintos procesos de transformación en **Power BI**, incluyendo:  
-
-- **Limpieza y filtrado de datos** para eliminar valores inconsistentes o duplicados.  
-- **Aplicación de cálculos DAX** para organizar y analizar la información de manera óptima.  
-- **Creación de dashboards interactivos** que permiten visualizar patrones y tendencias de los datos recopilados.  
-
----
-
-## 📊 Medidas DAX Utilizadas  
-Dentro del análisis en Power BI, se han implementado las siguientes **medidas DAX**:  
-
-- 📌 **Cálculo del promedio de calificación** por categoría.  
-- 📌 **Contadores de registros** para cada categoría evaluada.  
-- 📌 **Segmentación de datos** según sexo, edad y estado civil, permitiendo una comparación más detallada.  
