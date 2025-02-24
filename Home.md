@@ -33,15 +33,11 @@
 
 📖 [Leer Introducción](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Introducci%C3%B3n)  
 🎯 [Objetivos del Proyecto](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Objetivos)  
-🛠️ [Tecnologías Utilizadas](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Tecnolog%C3%ADas-Utilizadas)  
+🛠️ [Tecnologías Utilizadas](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Tecnolog%C3%ADas-Utilizadas) 
 🔧 [Guía de Instalación](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Instalaci%C3%B3n)  
 ⚙️ [Funcionalidades](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Funcionalidades)  
 📊 [Explicación de los Gráficos](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Explicaci%C3%B3n-de-los-Gr%C3%A1ficos)  
-
-
-
-
-
+📂 [Estructura de Datos y Ejemplo de Análisis](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Estructura-de-Datos-y-Ejemplo-de-An%C3%A1lisis)  
 
 
  
