@@ -1,4 +1,4 @@
-## ⚙️ Tecnologías Utilizadas  
+## 🛠 Arquitectura del Proyecto
 
 ### 📊 Fase Inicial: Registro en Excel  
 - Creación de un conjunto de preguntas y almacenamiento de respuestas.  
@@ -20,3 +20,6 @@
 - [NumPy](https://numpy.org/doc/)  
 - [Pandas](https://pandas.pydata.org/docs/)  
 - [Power BI](https://learn.microsoft.com/es-es/power-bi/)  
+
+
+## 📂 Estructura del Proyecto
