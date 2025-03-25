@@ -40,6 +40,7 @@
 📂 [Estructura de Datos y Ejemplo de Análisis](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Estructura-de-Datos-y-Ejemplo-de-An%C3%A1lisis)  
 📊 [Metodología y Fuentes de Datos](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Metodolog%C3%ADa-y-Fuentes-de-Datos)  
 🖥️ [Uso y Navegación](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Uso-y-Navegaci%C3%B3n)  
+🏗️[Arquitectura de la Aplicación](https://github.com/Manuelasanchez71/Ciencia-de-Datos-/wiki/Arquitectura-de-la-Aplicaci%C3%B3n)
 
 
 
