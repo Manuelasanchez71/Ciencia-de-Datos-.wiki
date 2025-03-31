@@ -6,3 +6,12 @@
 
 ```sh
 pip install flask numpy pandas
+
+# Clonar el repositorio
+git clone https://github.com/Manuelasanchez71/Ciencia-de-Datos-
+
+# Navegar al directorio del proyecto
+cd ruletadelavida
+
+
+
