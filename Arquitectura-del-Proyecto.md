@@ -21,5 +21,3 @@
 - [Pandas](https://pandas.pydata.org/docs/)  
 - [Power BI](https://learn.microsoft.com/es-es/power-bi/)  
 
-
-## 📂 Estructura del Proyecto
