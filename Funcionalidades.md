@@ -71,7 +71,7 @@
 ---
 # 🧑‍💻 Panel de Usuario  
 
-# 🔐 Registro y Autenticación
+## 🔐 Registro y Autenticación
 
 ## 📝 Registro de Usuario
 - 🆔 Nombre de usuario (único en el sistema).
