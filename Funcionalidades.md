@@ -1,78 +1,135 @@
 
 ### ⚙️ Funcionalidades
 
-```markdown
-# Funcionalidades
+# 🎛️ Panel de Administración
 
-## Funcionalidades para Usuarios
+## 📊 Dashboard Principal
 
-### Registro y Autenticación
-- **Registro de usuario**: Creación de cuenta con nombre de usuario, correo electrónico y contraseña
-- **Inicio de sesión**: Autenticación segura para acceder a la plataforma
-puedes llenar encuesta, las veces que quiera, con 8 dimensiones y datos personales 
-le muestra un grafico radal, puede ver sus respuestas 
+### 📌 Estadísticas Generales
+- **Total de Usuarios**: Contador en tiempo real de usuarios registrados.
+- **Promedio General**: Calificación media de todas las evaluaciones.
 
+### 📈 Gráficos de Resumen
+- 📊 **Promedio por Categorías**: Gráfico de barras mostrando el promedio de cada dimensión.
+- 🥧 **Distribución por Categorías**: Gráfico de torta mostrando la distribución.
+- 📉 **Progreso en el Tiempo**: Gráfico de líneas con tendencias temporales.
 
-### Evaluación de la Ruleta de la Vida
-- **Cuestionario completo**: Evaluación de 8 dimensiones clave de la vida
-- **Cuestionarios rápidos**: Versiones abreviadas para evaluaciones frecuentes
-- **Historial de respuestas**: Acceso a evaluaciones anteriores
+### ⚡ Acciones Rápidas
+- 📥 **Descargar Respuestas**: Exportación a Excel de todas las respuestas de usuarios.
+- 🔍 **Filtrar por Categoría**: Selector para visualizar datos de dimensiones específicas.
 
-### Visualización de Resultados
-- **Gráfico de radar**: Visualización principal en forma de "ruleta"
-- **Gráficos de barras**: Comparación entre diferentes dimensiones
-- **Gráficos de tendencia**: Evolución de puntuaciones a lo largo del tiempo
-- **Exportación de resultados**: Descarga de gráficos en formato PNG/PDF
+---
 
-### Análisis y Recomendaciones
-- **Resumen de puntos fuertes**: Identificación de áreas con mejor puntuación
-- **Áreas de mejora**: Sugerencia de dimensiones que requieren atención
-- **Recomendaciones personalizadas**: Sugerencias basadas en las respuestas
-- **Comparación con promedios**: Contextualización de resultados con datos agregados
+## 👥 Gestión de Usuarios
 
-### Seguimiento y Objetivos
-- **Establecimiento de metas**: Definición de objetivos para cada dimensión
-- **Recordatorios**: Notificaciones para realizar evaluaciones periódicas
-- **Seguimiento de progreso**: Visualización de avances hacia los objetivos
-- **Notas personales**: Espacio para reflexiones sobre cada dimensión
+### 📋 Listado Completo
+- Tabla con todos los usuarios registrados.
+- **Columnas**: ID, Nombre de Usuario, Rol.
 
-## Funcionalidades para Administradores
+### ⚙️ Acciones por Usuario
+- 👁️ **Ver Respuestas**: Acceso a todas las evaluaciones del usuario seleccionado.
+- ✏️ **Editar Usuario**: Modificación de datos personales y credenciales.
+- 🗑️ **Eliminar Usuario**: Borrado de cuenta con confirmación de seguridad.
+- 🔄 **Cambiar Rol**: Asignación de permisos de administrador o usuario estándar.
 
-### Gestión de Usuarios
-- **Panel de administración**: Interfaz para gestionar usuarios y datos
-- **Listado de usuarios**: Visualización y búsqueda de usuarios registrados
-- **Edición de perfiles**: Capacidad para modificar información de usuarios
-- **Gestión de permisos**: Asignación de roles (usuario, administrador)
+### 📊 Gráficos Analíticos
+- 📈 **Distribución de Calificaciones**: Histograma general de todas las puntuaciones.
+- 📊 **Calificaciones por Categoría**: Barras de promedios entre las 8 dimensiones.
+- 👥 **Calificaciones por Grupo de Edad**: Barras por rangos etarios.
+- 🚻 **Calificaciones por Sexo**: Comparativa de resultados por género.
+- 🎯 **Perfil de la Ruleta de la Vida**: Gráfico radar con el promedio general.
+- 📉 **Tendencia Temporal**: Evolución de puntuaciones a lo largo del tiempo.
+- 🔗 **Correlación entre Categorías**: Matriz de correlación entre dimensiones.
 
+### 🔍 Herramientas de Análisis
+- 🛠️ Filtros combinados (categoría + demografía + tiempo).
+- 📊 Comparativas entre segmentos.
+- 📥 Exportación de respuestas a Excel.
 
-### Análisis de Datos
-- **Estadísticas generales**: Métricas sobre uso de la plataforma
-- **Análisis demográfico**: Distribución de usuarios por edad, género, etc.
-- **Análisis de respuestas**: Tendencias y patrones en las evaluaciones
-- **Exportación de datos**: Descarga de datos para análisis externos
+---
 
-### Configuración del Sistema
-- **Personalización de cuestionarios**: Modificación de preguntas y categorías
-- **Ajuste de parámetros**: Configuración de aspectos técnicos de la plataforma
-- **Gestión de contenidos**: Actualización de textos informativos y recomendaciones
-- **Copias de seguridad**: Generación y restauración de backups
+## 📩 Gestión de Contactos
 
-## Funcionalidades Técnicas
+### 📬 Formularios de Contacto
+- Listado de todos los mensajes recibidos a través del formulario de contacto.
+- **Información completa**: ID, Nombre, Email, Mensaje.
 
-### Seguridad
-- **Autenticación segura**: Protección de credenciales y sesiones
-- **Encriptación de datos**: Protección de información sensible
-- **Protección CSRF**: Prevención de ataques de falsificación de solicitudes
-- **Validación de entradas**: Filtrado de datos para prevenir inyecciones
+---
 
-### Rendimiento
-- **Caché de datos**: Optimización de tiempos de respuesta
-- **Carga diferida**: Mejora de la experiencia de usuario
-- **Optimización de consultas**: Eficiencia en interacciones con la base de datos
-- **Compresión de recursos**: Reducción de tiempos de carga
+## 🗺️ Navegación y Diseño
 
-### Accesibilidad
-- **Diseño responsivo**: Adaptación a diferentes dispositivos y tamaños de pantalla
-- **Compatibilidad con lectores de pantalla**: Soporte para usuarios con discapacidad visual
-- **Contraste adecuado**: Legibilidad para usuarios con dificultades visuales
-- **Navegación por teclado**: Accesibilidad para usuarios que no utilizan ratón
+### 📌 Menú Lateral
+- 🚀 Acceso directo a todas las secciones (Dashboard, Usuarios, Análisis, Contactos).
+- 🔵 Indicadores visuales de sección activa.
+- 📏 Opción para colapsar/expandir en dispositivos de escritorio.
+
+### 📱 Diseño Responsivo
+- 🔄 Adaptación automática a diferentes tamaños de pantalla.
+- 📲 Versión optimizada para tablets y smartphones.
+- 🔀 Reorganización de elementos para mantener usabilidad en dispositivos pequeños.
+
+---
+# 🧑‍💻 Panel de Usuario  
+
+# 🔐 Registro y Autenticación
+
+## 📝 Registro de Usuario
+- 🆔 Nombre de usuario (único en el sistema).
+- 🔑 Contraseña.
+- 📧 Correo electrónico válido.
+- 📱 Teléfono.
+
+### 🔔 Confirmación
+- ✅ Tras el registro exitoso, se envía un correo de confirmación (opcional).
+- 🔒 **Almacenamiento**: Los datos se guardan en la base de datos con la contraseña hasheada.
+
+## 🔑 Inicio de Sesión
+- 👤 Nombre de usuario o correo electrónico.
+- 🔒 Contraseña.
+
+---
+
+# 📊 Evaluación de la Ruleta de la Vida
+
+## 📝 Cuestionario Completo
+1️⃣ **Salud y Bienestar**  
+2️⃣ **Relaciones**  
+3️⃣ **Carrera y Propósito**  
+4️⃣ **Finanzas**  
+5️⃣ **Desarrollo Personal y Crecimiento**  
+6️⃣ **Diversión y Ocio**  
+7️⃣ **Espiritualidad**  
+8️⃣ **Entorno Físico y Hogar**  
+
+### 📌 Formato
+- 📋 Cada dimensión contiene 2-3 preguntas específicas.
+- 🔢 Las respuestas se dan en una escala del 1 al 10.
+- 🎚️ Interfaz intuitiva con sliders para seleccionar valores.
+
+### 🔍 Datos Personales
+- 🆔 Nombre.
+- 🎂 Edad.
+- 🚻 Sexo.
+- 💍 Estado civil.
+
+### 🧭 Navegación.
+- ⬅️➡️ Botones para avanzar/retroceder entre secciones.
+
+---
+
+## 🔄 Frecuencia de Uso
+- 🔓 **Sin limitaciones**: El usuario puede completar la evaluación tantas veces como desee.
+- 📆 **Recomendación**: Se sugiere realizar la evaluación periódicamente (mensual o trimestralmente).
+- 📜 **Historial**: Todas las evaluaciones se guardan para seguimiento a lo largo del tiempo.
+
+---
+
+# 📊 Visualización de Resultados
+
+## 📍 Gráfico Radar Principal
+- 🎯 **Representación**: Muestra las 8 dimensiones en formato de "ruleta" o gráfico de radar.
+- 🔢 **Escala**: Visualización del 1 al 10 para cada dimensión.
+
+## 📊 Análisis de Resultados
+- 📈 **Resumen de respuestas **.
+
